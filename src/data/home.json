@@ -5,10 +5,10 @@
     "ctaLabel": "Explore our programs",
     "ctaEyebrow": "Societies, projects and events",
     "latestEvent": {
-      "label": "Latest event",
-      "title": "Hacktoberfest Hack Day Accra",
-      "linkLabel": "See the photos",
-      "href": "/programs/#gallery"
+      "label": "Upcoming event",
+      "title": "Python Foundations, June 5 and 12",
+      "linkLabel": "See the details",
+      "href": "/events/python-foundations/"
     }
   },
   "whatWeDo": {

@@ -1336,3 +1336,112 @@
     transition: none;
   }
 }
+
+/* Event page and the upcoming event card on the Programs page. */
+.event-details {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 2rem;
+}
+.event-details > div {
+  border-top: 1px solid #d6dfd6;
+  padding-top: 1.25rem;
+}
+.event-details dt {
+  font-size: 0.875rem;
+  color: #526157;
+}
+.event-details dd {
+  font-size: 1.1875rem;
+  font-weight: 700;
+  line-height: 1.45;
+  color: #0b2416;
+}
+.event-details .event-note {
+  font-size: 0.9375rem;
+  font-weight: 400;
+  color: #526157;
+  margin-top: 0.35rem;
+}
+.event-gap {
+  margin-top: 3.5rem;
+}
+.event-text h3,
+.event-day h3,
+.upcoming-event h3 {
+  font-size: 1.375rem;
+  font-weight: 700;
+  line-height: 1.3;
+  margin-bottom: 0.9rem;
+}
+.event-text p,
+.event-text li {
+  color: #405a44;
+  line-height: 1.75;
+}
+.event-text p + p {
+  margin-top: 1rem;
+}
+.event-text ul {
+  list-style: disc;
+  padding-left: 1.25rem;
+}
+.event-text li + li {
+  margin-top: 0.4rem;
+}
+.event-email {
+  color: #046e00;
+  font-weight: 700;
+  text-decoration: underline;
+  overflow-wrap: anywhere;
+}
+.event-report {
+  background: white;
+  border: 1px solid #0b2416;
+  padding: 1.75rem;
+}
+.event-day {
+  border-top: 1px solid #425847;
+  padding-top: 1.5rem;
+}
+.event-day > p,
+.event-day dt {
+  color: #b8cbbb;
+}
+.event-day dl > div {
+  display: grid;
+  grid-template-columns: 8.5rem minmax(0, 1fr);
+  gap: 1rem;
+  margin-top: 0.9rem;
+}
+.upcoming-event {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  background: white;
+  border: 1px solid #0b2416;
+  padding: 2rem;
+  margin-bottom: 2.5rem;
+}
+.upcoming-event h3 {
+  margin-bottom: 0.4rem;
+}
+.upcoming-event p:not(.eyebrow) {
+  color: #405a44;
+  line-height: 1.7;
+}
+.upcoming-event .eyebrow {
+  color: #046e00;
+  margin-bottom: 0.6rem;
+}
+@media (max-width: 700px) {
+  .event-details {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .event-day dl > div {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.1rem;
+  }
+}

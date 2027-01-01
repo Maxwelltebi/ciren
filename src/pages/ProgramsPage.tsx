@@ -116,6 +116,19 @@ export default function ProgramsPage({ onApply }: { onApply: () => void }) {
             title="A reason to come together. A place to share the work."
             intro="Events bring people out of their individual projects and into a wider conversation. These are the formats at the heart of our work."
           />
+          <article className="upcoming-event">
+            <div>
+              <p className="eyebrow">Upcoming event</p>
+              <h3>The CIReN Experience: Python Foundations</h3>
+              <p>
+                A free two-day Python workshop for beginners. June 5 and June
+                12, 2027.
+              </p>
+            </div>
+            <Link to="/events/python-foundations/" className="site-button">
+              See the details
+            </Link>
+          </article>
           <div className="editorial-grid-two">
             {programs.events.map((event) => (
               <div key={event.name}>

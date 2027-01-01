@@ -24,6 +24,7 @@ describe("pages and navigation", () => {
     ["/papers/", new RegExp(papers.heading)],
     ["/blog/", new RegExp(blog.heading)],
     ["/support/", /^Support Us$/],
+    ["/events/python-foundations/", /^Python Foundations$/],
   ])("renders %s with shared branding and footer", (path, heading) => {
     renderPage(path as string);
     expect(
@@ -53,6 +54,18 @@ describe("pages and navigation", () => {
     expect(screen.getByText("Coming Soon...")).toBeInTheDocument();
     expect(screen.queryByText("Published Work")).not.toBeInTheDocument();
     expect(screen.queryByText("Paper title goes here")).not.toBeInTheDocument();
+  });
+
+  it("links to the upcoming event and shows its Code of Conduct", async () => {
+    renderPage();
+    await userEvent.click(screen.getByRole("link", { name: "See the details" }));
+    expect(document.title).toBe("Python Foundations Workshop");
+    expect(
+      screen.getByRole("heading", { level: 2, name: "Code of Conduct" }),
+    ).toBeInTheDocument();
+    expect(
+      screen.getByRole("heading", { name: "Report a problem" }),
+    ).toBeInTheDocument();
   });
 
   it("renders a not-found page for unknown routes", () => {

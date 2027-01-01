@@ -1,0 +1,70 @@
+{
+  "_comment": "Content for /events/python-foundations/. When the room or registration is confirmed, update `venueNote` and `registration` here. The email below receives Code of Conduct reports, so someone must read it daily.",
+  "title": "Python Foundations",
+  "series": "The CIReN Experience",
+  "intro": "A free two-day workshop for university students in Ghana who have little or no coding experience. You will write your first Python program on day 1 and analyze data on day 2.",
+  "email": "admin@ciren.network",
+  "details": [
+    { "label": "Dates", "value": "Saturday, June 5 and Saturday, June 12, 2027", "note": "You attend both days." },
+    { "label": "Time", "value": "9:00 to 17:00", "note": "Check-in is from 8:30 to 9:00." },
+    { "label": "Venue", "value": "New Senate Room, Central University, Miotso", "note": "We are confirming the room booking." },
+    { "label": "Cost", "value": "Free", "note": "We plan to take 40 students." }
+  ],
+  "outcomes": [
+    "Write a program with conditions, loops, and functions",
+    "Store data in lists and dictionaries",
+    "Read a CSV file and handle errors",
+    "Use pandas to clean and summarize data",
+    "Make a chart and explain what it shows",
+    "Publish your code on GitHub"
+  ],
+  "audience": [
+    "The workshop is for university students who live in Ghana. You do not need any coding experience.",
+    "Bring a laptop if you have one. If you do not have one, tell us when you register."
+  ],
+  "days": [
+    {
+      "title": "Day 1: Python basics",
+      "date": "Saturday, June 5, 2027",
+      "sessions": [
+        { "time": "8:30 to 9:00", "topic": "Check-in, laptop setup, and starting quiz" },
+        { "time": "9:00 to 10:45", "topic": "Variables, data types, input, and printing" },
+        { "time": "11:00 to 12:45", "topic": "Conditions and loops" },
+        { "time": "12:45 to 13:45", "topic": "Lunch break" },
+        { "time": "13:45 to 15:30", "topic": "Lists, dictionaries, and functions" },
+        { "time": "15:45 to 17:00", "topic": "Build an expense tracker" }
+      ]
+    },
+    {
+      "title": "Day 2: Working with data",
+      "date": "Saturday, June 12, 2027",
+      "sessions": [
+        { "time": "8:30 to 9:00", "topic": "Check-in and review of the practice task" },
+        { "time": "9:00 to 10:45", "topic": "Files, CSV data, and errors" },
+        { "time": "11:00 to 12:45", "topic": "Packages from PyPI, and pandas" },
+        { "time": "12:45 to 13:45", "topic": "Lunch break" },
+        { "time": "13:45 to 15:30", "topic": "Charts with matplotlib" },
+        { "time": "15:45 to 17:00", "topic": "Build a data program and publish it on GitHub" }
+      ]
+    }
+  ],
+  "registration": {
+    "title": "Registration is not open yet.",
+    "text": "We will post the form on this page. To hear when it opens, send your name and university to"
+  },
+  "conduct": {
+    "intro": "This Code of Conduct applies to everyone at a CIReN event, in person and online. That includes students, mentors, organizers, speakers, and sponsors. Treat others with respect, give helpful feedback, and ask before you take or post a photo of someone.",
+    "notAllowed": [
+      "Harassment, threats, or bullying",
+      "Insults about gender, ethnicity, religion, disability, sexual orientation, age, appearance, or coding experience",
+      "Unwanted physical contact or sexual attention",
+      "Sharing someone's private information without permission",
+      "Continuing any behavior after being asked to stop"
+    ],
+    "response": [
+      "We will reply within 24 hours. We will keep your name private unless you agree to share it or someone's safety requires it. An organizer who is named in a report will not handle that report.",
+      "We may give a warning, remove the person from the event, or ban them from future CIReN events. We will tell you what we decided.",
+      "If someone is in immediate danger, call 112, Ghana's emergency number."
+    ]
+  }
+}

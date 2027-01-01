@@ -27,6 +27,10 @@ const columns = [
       { label: "Joining CIReN", to: "/programs/#getting-involved" },
       { label: "Host a campus club", to: "/programs/#questions" },
       { label: "Become a supporter", to: "/support/#support-form-section" },
+      {
+        label: "Code of Conduct",
+        to: "/events/python-foundations/#code-of-conduct",
+      },
     ],
   },
 ];

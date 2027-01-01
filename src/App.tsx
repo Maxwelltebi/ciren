@@ -9,6 +9,7 @@ import PapersPage from "./pages/PapersPage";
 import BlogPage from "./pages/BlogPage";
 import SupportPage from "./pages/SupportPage";
 import CheckInPage from "./pages/CheckInPage";
+import PythonFoundationsPage from "./pages/PythonFoundationsPage";
 
 // Unlisted routes: never linked, kept out of search results, shown without site chrome.
 const UNLISTED = new Set(["/check-in"]);
@@ -37,6 +38,7 @@ function RouteEffects() {
       "/blog": "Blog",
       "/support": "Support Us",
       "/check-in": "Event Check-In",
+      "/events/python-foundations": "Python Foundations Workshop",
     };
     document.title = titles[normalize(pathname)] ?? "Page not found";
     if (hash && hash !== "#") {
@@ -87,6 +89,10 @@ export default function App() {
           <Route path="/papers" element={<PapersPage />} />
           <Route path="/blog" element={<BlogPage />} />
           <Route path="/support" element={<SupportPage />} />
+          <Route
+            path="/events/python-foundations"
+            element={<PythonFoundationsPage />}
+          />
           <Route
             path="*"
             element={
